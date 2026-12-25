@@ -1,4 +1,4 @@
-#!/usr/bin/evn ruby  
+#!/usr/bin/env ruby  
 require 'nexpose'
   
 nsc = Nexpose::Connection.new('localhost-secondary', 'nxadmin', 'nxpassword', '3780')
