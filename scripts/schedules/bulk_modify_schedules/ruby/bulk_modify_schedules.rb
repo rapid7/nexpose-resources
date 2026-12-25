@@ -36,7 +36,7 @@ OptionParser.new do |opts|
 end.parse!
 
 unless ARGV[0]
-  $stderr.puts 'Action is required. Valid actions are: #{actions.join(', ')}. Use --help for instructions.'
+  $stderr.puts "Action is required. Valid actions are: #{actions.join(', ')}. Use --help for instructions."
   exit(1)
 end
 
@@ -104,7 +104,7 @@ if site_ids.empty?
     begin
       modify_site_schedule(nsc, site.id)
     rescue Nexpose::APIError => e
-      @log.warn "Site #{site.id} '#{site.name}'' failed: #{e.message}"
+      @log.warn "Site #{site.id} '#{site.name}' failed: #{e.message}"
       next
     end
   end
